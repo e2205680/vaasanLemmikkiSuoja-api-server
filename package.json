@@ -1,0 +1,21 @@
+{
+    "scripts": { 
+        "start": "concurrently \"npm run server-b\" \"npm run server-a\"",
+        "server-b": "node server-b/server-b.js",
+        "server-a": "node server-a/server-a.js"
+    },
+    "name": "vaasanlemmikkisuoja-api-server",
+    "version": "1.0.0",
+    "main": "index.js",
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "dotenv": "^17.2.3",
+        "express": "^5.2.1",
+        "sqlite3": "^5.1.7"
+    },
+    "devDependencies": {
+        "concurrently": "^9.2.1"
+    }
+}

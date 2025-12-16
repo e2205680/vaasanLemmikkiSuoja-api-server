@@ -1,0 +1,51 @@
+
+1. Check that you have installed in your computer node and  git:
+
+	Open your cmd terminal and write: 
+	
+			node -v
+			
+			npm -v
+					If the versions of node and npm doesn'n appear, you must install them.
+			git
+					If a lot of text does not appear, install git
+			
+2. Clone the repository:
+
+	In the cmd terminal write: 
+	
+			git clone https://github.com/USERNAME/vaasanLemmikkiSuoja-api-server.git
+	
+	Then change to the project folder:
+	
+			cd vaasanLemmikkiSuoja-api-server
+
+3. Create the .env file:
+
+			cp .env.example .env
+   
+	Inside your own .env file create your own API_KEY:
+			
+			API_KEY=your_real_api_key_here
+			
+4. Open Visual Studio
+
+5. In Visual Studio open the folder: 
+		
+			vaasanLemmikkiSuoja-api-server
+
+6. Open a new Terminal to Install dependencies:
+
+	From the project root vaasanLemmikkiSuoja-api-server
+
+			npm install
+	
+7. Start the servers 
+
+	npm start
+	
+8. open the html page with the url:
+
+		http://localhost:3000/html/etusivu.html
+		
+9. Explore the content of the local html web page
