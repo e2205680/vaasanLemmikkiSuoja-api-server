@@ -55,16 +55,16 @@
 
 		npm start
 	
-8. open the html page with the url:
+10. open the html page with the url:
 
 		http://localhost:3000/html/etusivu.html
 		
-9. Explore the content of the local html web page
+11. Explore the content of the local html web page
 
-10 To stop the servers:
+12. To stop the servers:
 
-	10.1	In the Visual Studio Terminal (due the servers are still running)
+	12.1	In the Visual Studio Terminal (due the servers are still running)
 			press simultaneously ctrl + c
-	10.2	A list of options are listed - Type the optio "0" (zero)
-	10.3 	After that click "Enter"
-	10.4  	The server are now close.
+	12.2	A list of options are listed - Type the optio "0" (zero)
+	12.3 	After that click "Enter"
+	12.4  	The server are now close.
