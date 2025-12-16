@@ -9,43 +9,62 @@
 					If the versions of node and npm doesn'n appear, you must install them.
 			git
 					If a lot of text does not appear, install git
+					
+2. Create a new folder in the place you want to have the project 
+
+		cmkdir newFolder
+
 			
-2. Clone the repository:
+3. Clone the repository:
 
-	In the cmd terminal write: 
+	3.1 Move to the newFolder just created or to the folder that have other node-api folders:
+		
+		cd newFolder
 	
-			git clone https://github.com/USERNAME/vaasanLemmikkiSuoja-api-server.git
+	3.2 write the command: 
 	
-	Then change to the project folder:
+			git clone https://github.com/e2205680/vaasanLemmikkiSuoja-api-server.git
 	
-			cd vaasanLemmikkiSuoja-api-server
+	A new folder vaasanLemmikkiSuoja-api-server has been created inside newFolder with all the content by cloning inside the newFolder
 
-3. Create the .env file:
+4.- Move to the cloned folder "vaasanLemmikkiSuoja-api-server"
 
-			cp .env.example .env
+		cd vaasanLemmikkiSuoja-api-server
+
+5. Create the .env file inside the cloned folder "vaasanLemmikkiSuoja-api-server":
+
+			copy .env.example .env
    
 	Inside your own .env file create your own API_KEY:
 			
 			API_KEY=your_real_api_key_here
 			
-4. Open Visual Studio
+6. Open Visual Studio
 
-5. In Visual Studio open the folder: 
+7. In Visual Studio open the folder: 
 		
 			vaasanLemmikkiSuoja-api-server
 
-6. Open a new Terminal to Install dependencies:
+8. Open a new Terminal to Install dependencies:
 
 	From the project root vaasanLemmikkiSuoja-api-server
 
 			npm install
 	
-7. Start the servers 
+9. Start the servers 
 
-	npm start
+		npm start
 	
 8. open the html page with the url:
 
 		http://localhost:3000/html/etusivu.html
 		
 9. Explore the content of the local html web page
+
+10 To stop the servers:
+
+	10.1	In the Visual Studio Terminal (due the servers are still running)
+			press simultaneously ctrl + c
+	10.2	A list of options are listed - Type the optio "0" (zero)
+	10.3 	After that click "Enter"
+	10.4  	The server are now close.
